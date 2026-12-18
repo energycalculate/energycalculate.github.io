@@ -1,6 +1,34 @@
 //读表数据
 const powerBillingPeriods = [
     {
+        billingPeriodDate: "2026-12-18",
+        totalBillingPaid: 435,
+        tier: 3,
+        meters: [
+            {
+                meterId: "1号表",
+                currentReading: [9530],
+                peopleCount: 1.5
+            },
+            {
+                meterId: "2号表",
+                currentReading: [11193],
+                peopleCount: 1.5
+            },
+            {
+                meterId: "3号表+5号表",
+                currentReading: [10029, 8724],
+                peopleCount: 1
+            },
+            {
+                meterId: "4号表",
+                currentReading: [8284],
+                peopleCount: 2
+            },
+        ]
+    },
+
+    {
         billingPeriodDate: "2026-11-20",
         totalBillingPaid: 331.7,
         tier: 3,
